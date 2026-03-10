@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Log-In</title>
+</head>
+
+  <style>
+  :root{
+  --primary: #6F4E37;   /* warna utama website (button, link, highlight) */
+  --dark: #3E2723;      /* warna gelap untuk navbar, footer, atau hover button */
+  --cream: #F5F5DC;     /* background utama halaman agar terasa hangat dan lembut */
+  --light: #FFF8E1;     /* background card / form seperti login, signup, menu card */
+  --accent: #D7CCC8;    /* warna aksen untuk border, card, atau elemen kecil */
+  --text: #333333;      /* warna teks utama supaya mudah dibaca */
+}
+  
+    body{
+      display: flex;
+      text-align: center;
+      color: white;
+      background: var(--dark);
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      font-family: Poppins, sans-serif;
+    }
+    
+    .form{
+      background: var(--light);
+      padding: 10px;
+      border-radius: 5px;
+      width: 100%;
+      box-sizing: border-box;
+      border: none;
+    }
+    
+    .checklist{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .checklist label{
+      display: flex;
+      align-items: center;
+      gap: 3px;
+    }
+    
+    .btn{
+      display: block;
+      background: var(--dark);
+      color: white;
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      box-sizing: border-box;
+      margin-top: 15px;
+      text-decoration: none;
+    }
+    
+    .kumpulanlogo{
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      margin: 0px 20px;
+    }
+    
+    .logo i{
+      font-size: 25px;
+      text-decoration: none;
+      background: var(--primary);
+      padding: 6px 20px;
+      border-radius: 5px;
+      color: white;
+    }
+    
+    .links{
+      display: flex;
+      text-decoration: none;
+      justify-content: center;
+      margin-top: 30px;
+      gap: 5px;
+    }
+    
+    .links p{
+      margin: 0;
+    }
+    
+    .section{
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 10px;
+      padding: 40px;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    
+    .lnk{
+      color: white;
+      text-decoration: none;
+    }
+    
+    .divider{
+      display: flex;
+      align-items: center;
+      margin: 20px 0;
+    }
+    
+    .divider::before,
+    .divider::after{
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(255,255,255,0.4);
+    }
+    
+    .divider span{
+      padding: 0 10px;
+      font-size: 14px;
+    }
+    
+    .input-box{
+      position: relative;
+    }
+    
+    .input-box i{
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #666;
+    }
+    
+    .input-box input{
+      padding-left: 35px; /* memberi ruang untuk icon */
+    }
+
+  </style>
+
+
+<body>
+  <div class="section">
+    <div class="judul">
+      <h2 id="logo">LGKRSC</h2>
+      <h1>Welcome Back</h1>
+      <p>Please login your account</p>
+    </div>
+    
+    <form class="login">
+      <p class="input-box">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="text" class="form" placeholder="Enter Your Email">
+      </p>
+      
+      <p class="input-box">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" class="form" placeholder="Enter Your Password">
+      </p>
+    </form>
+    
+    <div class="checklist">
+      <div>
+        <label>
+          <input type="checkbox">Remember Me
+        </label>
+      </div>
+      <div>
+        <a href="#" class="lnk">Forgot Password?</a>
+      </div>
+    </div>
+    
+    <a href="welcome.html" class="btn">Log-In</a>
+    
+    <div class="divider">
+      <span class="divider">Or Continue With</span>
+    </div>
+    
+    <div class="kumpulanlogo">
+      <div class="logo">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+      
+      <div class="logo">
+        <a href="#"><i class="fa-brands fa-google"></i></a>
+      </div>
+      
+      <div class="logo">
+        <a href="#"><i class="fa-brands fa-apple"></i></a>
+      </div>
+    </div>
+    
+    <div class="links">
+      <p>Don't Have Account?</p>
+      <a href="signup.html" class="lnk">Sign-Up</a>
+    </div>
+  </div>
+</body>
+</html>
